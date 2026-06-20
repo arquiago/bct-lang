@@ -1,0 +1,5 @@
+let _ = print "Merry Christmas! Welcome to the Brasilia Compiler of Types (BCT)." in
+let _ = print "What is your name?" in
+let name = readLine () in
+let msg = concat "Hello, " name in
+print msg
